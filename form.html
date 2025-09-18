@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>First Last – Form Page</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div id="page">
+    <h2>Contact / Sign Up</h2>
+    <p><a href="index.html">Back to Introductory Page</a></p>
+
+    <form>
+      <fieldset>
+        <legend>Basic Info</legend>
+
+        <p>
+          <label for="name">Name:</label><br>
+          <input id="name" name="name" type="text" placeholder="Your full name" required>
+        </p>
+
+        <p>
+          <label for="email">Email:</label><br>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required>
+        </p>
+
+        <p>
+          <label for="password">Password:</label><br>
+          <input id="password" name="password" type="password" required>
+        </p>
+      </fieldset>
+
+      <h4>Preferences</h4>
+
+      <p>Choose your plan:</p>
+      <p>
+        <label><input type="radio" name="plan" value="starter"> Starter</label><br>
+        <label><input type="radio" name="plan" value="growth"> Growth</label><br>
+        <label><input type="radio" name="plan" value="pro"> Pro</label>
+      </p>
+
+      <p>Extras:</p>
+      <p>
+        <label><input type="checkbox" name="extras" value="training"> Training</label><br>
+        <label><input type="checkbox" name="extras" value="priority"> Priority Support</label>
+      </p>
+
+      <p>
+        <label for="features">Select desired features (multiple):</label><br>
+        <select id="features" name="features" multiple size="4">
+          <option>Analytics</option>
+          <option>SSO</option>
+          <option>Custom Reports</option>
+          <option>API Access</option>
+        </select>
+      </p>
+
+      <p>
+        <label for="start">Preferred start date:</label><br>
+        <input id="start" name="start" type="date">
+      </p>
+
+      <p>
+        <input type="submit" value="Submit">
+      </p>
+    </form>
+  </div>
+
+</body>
+</html>
